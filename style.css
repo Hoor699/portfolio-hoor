@@ -1,0 +1,343 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Dark Slate Blue (Professional) */
+    color: #f8fafc;            /* Off-white (Aankhon ko chubhta nahi) */
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.main-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section {
+    padding: 60px 0;
+    border-bottom: 1px solid #7eb4e9;
+}
+
+.section:last-of-type {
+    border-bottom: none;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #fff6f6;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+/* Paragraphs ke liye thoda sa light grey taake headings zyada prominant hon */
+p {
+    font-size: 1.1rem;
+    color: #cbd5e1; /* Light Slate Grey */
+    margin-bottom: 20px;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 100px 20px;
+    background: radial-gradient(circle at top right, #1e293b, #0f172a); 
+    text-align: center;
+    border-bottom: 1px solid #334155; /* Dark border */
+}
+
+.tagline {
+    font-size: 1.4rem;
+    color: #38bdf8; /* Blue accent color for professional look */
+    margin-top: -10px;
+    margin-bottom: 30px;
+}
+
+.social-links a {
+    color: #ffffff; /* Social icons white karein */
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.profile-pic-container {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Circle shape */
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 4px solid #000000; /* Border around image */
+    box-shadow: 0 0 0 5px rgba(108, 117, 125, 0.2);
+}
+
+.profile-pic {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-card {
+    background: #1e293b; /* Dark background for card */
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.project-info h3 {
+    color: #ffffff; /* Project title pure white */
+}
+
+.project-info p {
+    color: #94a3b8; /* Project description light grey */
+}
+
+/* Skills Section */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.skill-item {
+    background-color: #e9ecef;
+    color: #495057;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.skill-item:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Projects Section - Card Styling */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); /* Responsive grid */
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #dee2e6;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.project-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.category {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #6c757d;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.project-info h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #212529;
+}
+
+.project-info p {
+    font-size: 1rem;
+    color: #495057;
+    margin-bottom: 15px;
+}
+
+.tech-stack {
+    margin: 20px 0;
+}
+
+.tech-stack span {
+    background: #e9ecef;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    display: inline-block;
+    color: #495057;
+}
+
+.btn-view {
+    display: inline-block;
+    margin-top: 10px;
+    background: #007bff; /* Primary blue button */
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+}
+
+.btn-view:hover {
+    background: #0056b3;
+}
+
+#contact {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #0a192f; /* Deep Navy Blue */
+    color: #e6f1ff; /* Light Text */
+}
+
+.btn-contact {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    border: 2px solid #64ffda; /* Teal color border */
+    color: #64ffda;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-contact:hover {
+    background: rgba(100, 255, 218, 0.1); /* Hover effect */
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #000000; /* Dark footer */
+    color: #ffeeee;
+    font-size: 0.9rem;
+    margin-top: 50px;
+}
+
+/* Animations */
+.initial-hidden {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+h1, h2, h3 {
+    color: #f8fafc;
+    font-weight: 700;
+}
+
+/* Header/Hero Section Enhancement */
+.hero-section {
+    padding: 100px 20px;
+    background: radial-gradient(circle at top right, #1e293b, #0f172a);
+    text-align: center;
+}
+
+.profile-pic {
+    border: 4px solid #38bdf8; /* Blue border */
+    padding: 5px;
+    transition: transform 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.05);
+}
+
+/* Skills Grid Professional Look */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.skill-item {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.skill-item:hover {
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+
+/* New Professional Contact Section Style */
+#contact {
+    padding: 100px 20px;
+    background: #1e293b; /* Slightly lighter than body */
+    margin: 50px 0;
+    border-radius: 20px;
+}
+
+.btn-contact {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(56, 189, 248, 0.2);
+}
+
+.btn-contact:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(56, 189, 248, 0.4);
+    background-color: #7dd3fc;
+}
